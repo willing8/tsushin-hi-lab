@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://willing8.github.io/tsushin-hi-lab/sitemap.xml
