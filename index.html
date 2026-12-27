@@ -10,7 +10,8 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="通信費見直しラボ">
     <link rel="stylesheet" href="assets/style.css">
-    </head>
+    <style>header.site{background:#174b68;color:white}header.site a,header.site .logo span{color:white!important}body{background:#f1f7fa}.chatgpt-intro{background:white;border:1px solid #d9e5e4;border-radius:16px;padding:20px;margin:18px 0;line-height:1.7}.chatgpt-intro strong{color:#174b68;font-size:clamp(22px,4vw,34px);display:block}.chatgpt-intro p{margin:8px 0}.chatgpt-intro a{color:#174b68;font-weight:700}.chatgpt-intro label{display:block;margin:8px 0}.chatgpt-intro input{max-width:100%;width:150px;padding:8px;border:1px solid #879a9a;border-radius:6px}.chatgpt-intro output{display:block;font-size:24px;font-weight:bold;color:#174b68}</style>
+</head>
     <body>
     <div class="pr-bar">PR：本サイトは広告・アフィリエイトリンクを含みます。掲載順位は報酬額ではなく、料金と速度の評価で決めています。</div>
     <header class="site"><div class="wrap">
@@ -19,6 +20,7 @@
     <a href="index.html">節約診断</a><a href="sim.html">SIM比較</a><a href="hikari.html">光回線比較</a><a href="jal-mobile.html">JALモバイル</a><a href="qt-mobile.html">QTモバイル</a><a href="tone-mobile.html">トーンモバイル</a><a href="en-hikari.html">enひかり</a>
     </nav></div></header>
     <main class="wrap">
+<section class="chatgpt-intro" aria-label="年間節約額の試算"><strong>スマホ代、払いすぎていませんか？</strong><p>今の月額と乗り換え後の月額を比べてみましょう。</p><label>現在の月額（円） <input id="cg-now" type="number" min="0" value="6000"></label><label>変更後の月額（円） <input id="cg-next" type="number" min="0" value="2970"></label><output id="cg-result" aria-live="polite">年間36,360円の節約</output><p>料金差のみの試算。端末代・通話料・割引条件・初期費用は別途確認してください。</p><script>(()=>{const a=document.getElementById('cg-now'),b=document.getElementById('cg-next'),o=document.getElementById('cg-result');function f(){if(!a.value||!b.value||!a.validity.valid||!b.validity.valid){o.textContent='有効な月額を入力してください';return}const d=(Number(a.value)-Number(b.value))*12;o.textContent='年間'+Math.abs(d).toLocaleString('ja-JP')+'円'+(d>=0?'の節約':'の負担増')}a.addEventListener('input',f);b.addEventListener('input',f);f()})();</script></section>
     
 <section class="hero">
 <h1>スマホ代、月いくら払っていますか？<br>3タップで年間節約額が出ます</h1>
