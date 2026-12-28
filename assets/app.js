@@ -29,7 +29,7 @@
     var rec;
     if(data==='s'){rec={name:'LINEMO ベストプラン（3GB）',price:990,why:'ソフトバンク回線で昼も速く、LINEのデータ消費がカウントされません。安さだけでMVNOを選ぶと昼の遅さで後悔しやすいため、速度重視でこちらを推します。',url:'https://www.linemo.jp/',aff:'linemo'};}
     else if(data==='m'){rec={name:'楽天モバイル Rakuten最強プラン（20GBまで）',price:2178,why:'使った量で料金が自動で決まり、少ない月は1,078円まで下がります。通話はRakuten Linkアプリで無料です。',url:'https://network.mobile.rakuten.co.jp/fee/saikyo-plan/index_a/',aff:'rakuten-mobile'};}
-    else if(data==='l'){rec={name:'ahamo（40GBまで）',price:3135,why:'ドコモ回線そのままで昼も安定し、5分かけ放題込み。速度を落とさずに大手プランから下げたい人の本命です。',url:'https://px.a8.net/svt/ejp?a8mat=4BGL03+EPAF42+5Z82+5YRHE',aff:'ahamo'};}
+    else if(data==='l'){rec={name:'ahamo（40GBまで）',price:3135,why:'ドコモ回線そのままで昼も安定し、5分かけ放題込み。速度を落とさずに大手プランから下げたい人の本命です。',url:'https://ahamo.com/',aff:'ahamo'};}
     else{rec={name:'楽天モバイル Rakuten最強プラン（無制限）',price:3278,why:'20GBを超えても3,278円で止まります。動画・テザリング中心でも料金の天井が読めます。',url:'https://network.mobile.rakuten.co.jp/fee/saikyo-plan/index_a/',aff:'rakuten-mobile'};}
     var saveM=current-rec.price;
     var saveY=saveM*12;
@@ -44,7 +44,7 @@
     else{html+='<div class="save-big">大きな節約余地は見当たりません</div><p>'+benefit(saveY)+'。</p>';}
     html+='<p><b>おすすめ：'+rec.name+' 月'+yen(rec.price)+'</b>（税込・2026年12月14日公式確認）</p><p>'+rec.why+'</p>'+hikari;
     html+='<!-- AFFILIATE_LINK_PLACEHOLDER: '+rec.aff+' 提携承認後、このCTAのhrefをアフィリエイトリンクへ差し替える -->';
-    html+='<a class="btn" data-affiliate="'+rec.aff+'" href="'+rec.url+'" target="_blank" rel="nofollow sponsored noopener">公式サイトで料金を確認する</a>';
+    html+='<a class="btn" data-affiliate="'+rec.aff+'" href="'+rec.url+'" target="_blank" rel="noopener">公式サイトで料金を確認する</a>';
     html+='<a class="btn ghost" href="sim.html">他の会社とも比べる</a>';
     html+='<p class="note">※概算です。端末代・通話料・オプション・割引条件は含みません。料金は税込の基本料金で、申し込み前に必ず公式サイトで最新条件をご確認ください。</p>';
     var box=document.getElementById('diag-result');
